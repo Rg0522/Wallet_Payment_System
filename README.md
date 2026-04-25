@@ -54,10 +54,8 @@ GET	/api/wallet/balance	Get wallet balance
 POST	/api/wallet/deposit	Deposit amount
 POST	/api/wallet/withdraw	Withdraw amount
 📸 Screenshots (Optional)
-👨‍💻 Author
 
-NoBrain-UI (Hardyansh)
-Pre-Final Year @ IIIT Ranchi | Full Stack Developer (Spring Boot + MERN)
+
 
 ⭐ Contribute
 
